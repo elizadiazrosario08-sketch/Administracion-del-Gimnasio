@@ -1,0 +1,10 @@
+PROYECTO: ADMINISTRACIÓN DEL GIMNASIO
+Estudiante: Eliza Díaz Rosario
+Matrícula: LR-2025-04019
+Carrera: Ingeniería en Software
+Institución: UFHEC - Recinto La Romana
+Asignatura: Lenguaje de Programación
+
+IMPORTANTE:
+Antes de entregar, agrega en la portada del PDF el enlace público real de tu repositorio de GitHub.
+El proyecto está preparado para publicarse, pero no se ha creado un repositorio remoto desde esta sesión.
